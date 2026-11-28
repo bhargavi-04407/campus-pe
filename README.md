@@ -72,14 +72,25 @@ This regenerates all datasets, EDA plots, trained `models/best_pipeline.joblib`,
 
 ### 3. Run Automated Tests
 ```powershell
-.venv\Scripts\pytest.exe -v
+.venv\Scripts\python.exe run_tests.py
 ```
+*(Or `.venv\Scripts\pytest.exe -v` on standard Python setups without a conflicting global `py.py`.)*
 
-### 4. Launch the Basic UI (Streamlit)
+### 4. Launch the Basic UI Locally (Streamlit)
 ```powershell
 .venv\Scripts\streamlit.exe run app.py
 ```
 Open the local URL printed by Streamlit (default `http://localhost:8501`), upload a PDF resume or paste plain text + job description, and click **Evaluate Suitability**.
+
+### 5. Deploy to Streamlit Community Cloud
+1. Ensure the latest changes (including `app.py`, `requirements.txt`, `.streamlit/config.toml`, and `models/best_pipeline.joblib`) are pushed to **https://github.com/bhargavi-04407/campus-pe**.
+2. Sign in to **https://share.streamlit.io/** with your GitHub account (`bhargavi-04407`) and click **Create app** -> **Deploy a public app from GitHub**.
+3. Configure:
+   - **Repository**: `bhargavi-04407/campus-pe`
+   - **Branch**: `main`
+   - **Main file path**: `app.py`
+   - **Advanced settings -> Python version**: `3.13` (matches `scikit-learn==1.9.1` and `models/best_pipeline.joblib`)
+4. Click **Deploy** — Streamlit Cloud installs `requirements.txt` and launches the live public app automatically.
 
 ---
 
