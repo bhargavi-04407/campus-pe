@@ -1,0 +1,88 @@
+{
+  "dataset_summary": {
+    "clean_rows": 1799,
+    "unique_resumes": 450,
+    "unique_jds": 90,
+    "class_counts": {
+      "Unsuitable": 909,
+      "Suitable": 451,
+      "Partially Suitable": 439
+    },
+    "score_mean": 53.6,
+    "score_std": 24.57
+  },
+  "finding_1_core_skill_coverage": {
+    "spearman_rho": 0.7306,
+    "spearman_p": 4.736078496765102e-300,
+    "kruskal_H": 881.52,
+    "kruskal_p": 3.8045618135698015e-192,
+    "mean_cov_by_class": {
+      "Unsuitable": 0.1706,
+      "Partially Suitable": 0.4541,
+      "Suitable": 0.681
+    }
+  },
+  "finding_2_keyword_stuffing_trap": {
+    "stuffed_count": 198,
+    "stuffed_mean_tfidf_cosine": 0.3292,
+    "stuffed_mean_gt_score": 46.04,
+    "normal_high_cos_mean_gt_score": 66.31,
+    "stuffed_mean_verified_ratio": 0.2576,
+    "normal_mean_verified_ratio": 0.72,
+    "mannwhitney_U": 16614.0,
+    "mannwhitney_p": 1.0042610163060317e-11,
+    "overall_tfidf_spearman_rho": 0.406
+  },
+  "finding_3_missing_info_vs_confirmed_mismatch": {
+    "missing_exp_count": 186,
+    "missing_exp_mean_score": 53.99,
+    "missing_exp_suitable_rate": 0.3011,
+    "confirmed_deficit_count": 501,
+    "confirmed_deficit_mean_score": 43.18,
+    "confirmed_deficit_suitable_rate": 0.0379,
+    "mannwhitney_p": 0.0007472163515912931
+  },
+  "finding_4_experience_gap": {
+    "spearman_rho": 0.2622,
+    "spearman_p": 8.999512479130216e-27,
+    "mean_gap_by_class": {
+      "Unsuitable": 0.37,
+      "Partially Suitable": 0.18,
+      "Suitable": 2.26
+    }
+  },
+  "finding_5_cross_domain_confounding": {
+    "same_domain_mean_score": 57.45,
+    "cross_domain_mean_score": 33.67,
+    "cross_domain_mean_tfidf": 0.0308,
+    "mannwhitney_p": 5.424121317338156e-52
+  },
+  "finding_6_data_quality_and_aliases": {
+    "raw_row_count": 1848,
+    "dropped_missing_target": 1,
+    "dropped_corrupted_or_short_text": 2,
+    "dropped_exact_duplicates": 46,
+    "clean_row_count": 1799,
+    "unique_resumes": 450,
+    "unique_jds": 90,
+    "class_distribution": {
+      "Unsuitable": 909,
+      "Suitable": 451,
+      "Partially Suitable": 439
+    },
+    "missing_exp_in_text_rate": 0.1151,
+    "missing_edu_in_text_rate": 0.1006,
+    "keyword_stuffed_rate": 0.1101,
+    "ood_row_count": 216,
+    "ood_class_distribution": {
+      "Unsuitable": 88,
+      "Suitable": 71,
+      "Partially Suitable": 57
+    },
+    "ood_domains": [
+      "Bioinformatics & Clinical AI",
+      "Quantitative FinTech & Risk",
+      "Robotics & Embedded Systems"
+    ]
+  }
+}

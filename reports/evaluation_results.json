@@ -1,0 +1,605 @@
+{
+  "best_model": "RandomForest",
+  "model_benchmarks": {
+    "RuleCosineBaseline": {
+      "train": {
+        "accuracy": 0.5747,
+        "f1_macro": 0.4637,
+        "f1_weighted": 0.554,
+        "roc_auc_ovr": 0.706,
+        "pr_auc_macro": 0.5005,
+        "cohen_kappa": 0.292,
+        "log_loss": 0.9874,
+        "brier_score": 0.5975
+      },
+      "test_in_dist": {
+        "accuracy": 0.5972,
+        "f1_macro": 0.5067,
+        "f1_weighted": 0.5851,
+        "roc_auc_ovr": 0.7193,
+        "pr_auc_macro": 0.5081,
+        "cohen_kappa": 0.3366,
+        "log_loss": 0.9577,
+        "brier_score": 0.5736,
+        "f1_macro_ci95": [
+          0.4553,
+          0.5573
+        ],
+        "accuracy_ci95": [
+          0.5444,
+          0.65
+        ]
+      },
+      "test_ood": {
+        "accuracy": 0.5463,
+        "f1_macro": 0.4958,
+        "f1_weighted": 0.5265,
+        "roc_auc_ovr": 0.7369,
+        "pr_auc_macro": 0.5428,
+        "cohen_kappa": 0.3108,
+        "log_loss": 1.0053,
+        "brier_score": 0.622,
+        "f1_macro_ci95": [
+          0.4296,
+          0.5608
+        ],
+        "accuracy_ci95": [
+          0.4722,
+          0.6111
+        ]
+      },
+      "generalization_gap_f1": -0.043
+    },
+    "SimpleCosineMLBaseline": {
+      "train": {
+        "accuracy": 0.7811,
+        "f1_macro": 0.748,
+        "f1_weighted": 0.7759,
+        "roc_auc_ovr": 0.9029,
+        "pr_auc_macro": 0.7901,
+        "cohen_kappa": 0.6434,
+        "log_loss": 0.5039,
+        "brier_score": 0.3018
+      },
+      "test_in_dist": {
+        "accuracy": 0.7417,
+        "f1_macro": 0.714,
+        "f1_weighted": 0.7365,
+        "roc_auc_ovr": 0.87,
+        "pr_auc_macro": 0.7489,
+        "cohen_kappa": 0.5785,
+        "log_loss": 0.5486,
+        "brier_score": 0.3504,
+        "f1_macro_ci95": [
+          0.6666,
+          0.757
+        ],
+        "accuracy_ci95": [
+          0.6944,
+          0.7861
+        ]
+      },
+      "test_ood": {
+        "accuracy": 0.7361,
+        "f1_macro": 0.6978,
+        "f1_weighted": 0.7212,
+        "roc_auc_ovr": 0.8771,
+        "pr_auc_macro": 0.7629,
+        "cohen_kappa": 0.5889,
+        "log_loss": 0.5633,
+        "brier_score": 0.3495,
+        "f1_macro_ci95": [
+          0.6357,
+          0.7544
+        ],
+        "accuracy_ci95": [
+          0.6713,
+          0.7917
+        ]
+      },
+      "generalization_gap_f1": 0.034
+    },
+    "RegularizedLogReg": {
+      "train": {
+        "accuracy": 0.8721,
+        "f1_macro": 0.8657,
+        "f1_weighted": 0.8744,
+        "roc_auc_ovr": 0.9734,
+        "pr_auc_macro": 0.9375,
+        "cohen_kappa": 0.7978,
+        "log_loss": 0.2698,
+        "brier_score": 0.168
+      },
+      "test_in_dist": {
+        "accuracy": 0.8278,
+        "f1_macro": 0.8255,
+        "f1_weighted": 0.8335,
+        "roc_auc_ovr": 0.9453,
+        "pr_auc_macro": 0.8611,
+        "cohen_kappa": 0.7282,
+        "log_loss": 0.3871,
+        "brier_score": 0.2461,
+        "f1_macro_ci95": [
+          0.7886,
+          0.863
+        ],
+        "accuracy_ci95": [
+          0.7917,
+          0.8667
+        ]
+      },
+      "test_ood": {
+        "accuracy": 0.6898,
+        "f1_macro": 0.5928,
+        "f1_weighted": 0.6342,
+        "roc_auc_ovr": 0.8025,
+        "pr_auc_macro": 0.666,
+        "cohen_kappa": 0.5018,
+        "log_loss": 1.4325,
+        "brier_score": 0.5158,
+        "f1_macro_ci95": [
+          0.5426,
+          0.6451
+        ],
+        "accuracy_ci95": [
+          0.625,
+          0.7546
+        ]
+      },
+      "generalization_gap_f1": 0.0402
+    },
+    "RandomForest": {
+      "train": {
+        "accuracy": 0.9931,
+        "f1_macro": 0.9923,
+        "f1_weighted": 0.9931,
+        "roc_auc_ovr": 0.9999,
+        "pr_auc_macro": 0.9998,
+        "cohen_kappa": 0.9888,
+        "log_loss": 0.1125,
+        "brier_score": 0.044
+      },
+      "test_in_dist": {
+        "accuracy": 0.8917,
+        "f1_macro": 0.8873,
+        "f1_weighted": 0.8929,
+        "roc_auc_ovr": 0.9685,
+        "pr_auc_macro": 0.9179,
+        "cohen_kappa": 0.8283,
+        "log_loss": 0.2979,
+        "brier_score": 0.1775,
+        "f1_macro_ci95": [
+          0.8536,
+          0.9183
+        ],
+        "accuracy_ci95": [
+          0.8583,
+          0.9222
+        ]
+      },
+      "test_ood": {
+        "accuracy": 0.8009,
+        "f1_macro": 0.7886,
+        "f1_weighted": 0.8013,
+        "roc_auc_ovr": 0.9337,
+        "pr_auc_macro": 0.8338,
+        "cohen_kappa": 0.6959,
+        "log_loss": 0.4517,
+        "brier_score": 0.2641,
+        "f1_macro_ci95": [
+          0.7379,
+          0.8393
+        ],
+        "accuracy_ci95": [
+          0.75,
+          0.8565
+        ]
+      },
+      "generalization_gap_f1": 0.105
+    },
+    "HistGradientBoosting": {
+      "train": {
+        "accuracy": 0.9778,
+        "f1_macro": 0.9758,
+        "f1_weighted": 0.9779,
+        "roc_auc_ovr": 0.9987,
+        "pr_auc_macro": 0.997,
+        "cohen_kappa": 0.9644,
+        "log_loss": 0.0983,
+        "brier_score": 0.0456
+      },
+      "test_in_dist": {
+        "accuracy": 0.8583,
+        "f1_macro": 0.8563,
+        "f1_weighted": 0.8634,
+        "roc_auc_ovr": 0.9694,
+        "pr_auc_macro": 0.9178,
+        "cohen_kappa": 0.7774,
+        "log_loss": 0.2919,
+        "brier_score": 0.1818,
+        "f1_macro_ci95": [
+          0.8207,
+          0.8898
+        ],
+        "accuracy_ci95": [
+          0.8249,
+          0.8917
+        ]
+      },
+      "test_ood": {
+        "accuracy": 0.8194,
+        "f1_macro": 0.8135,
+        "f1_weighted": 0.8229,
+        "roc_auc_ovr": 0.9372,
+        "pr_auc_macro": 0.8478,
+        "cohen_kappa": 0.7262,
+        "log_loss": 0.4395,
+        "brier_score": 0.2554,
+        "f1_macro_ci95": [
+          0.7571,
+          0.8612
+        ],
+        "accuracy_ci95": [
+          0.7639,
+          0.8704
+        ]
+      },
+      "generalization_gap_f1": 0.1195
+    },
+    "MLPNeuralNet": {
+      "train": {
+        "accuracy": 0.9555,
+        "f1_macro": 0.9494,
+        "f1_weighted": 0.9552,
+        "roc_auc_ovr": 0.993,
+        "pr_auc_macro": 0.9849,
+        "cohen_kappa": 0.9283,
+        "log_loss": 0.1404,
+        "brier_score": 0.0758
+      },
+      "test_in_dist": {
+        "accuracy": 0.8417,
+        "f1_macro": 0.8347,
+        "f1_weighted": 0.8436,
+        "roc_auc_ovr": 0.9512,
+        "pr_auc_macro": 0.8826,
+        "cohen_kappa": 0.747,
+        "log_loss": 0.3776,
+        "brier_score": 0.2286,
+        "f1_macro_ci95": [
+          0.7954,
+          0.8696
+        ],
+        "accuracy_ci95": [
+          0.8028,
+          0.875
+        ]
+      },
+      "test_ood": {
+        "accuracy": 0.6574,
+        "f1_macro": 0.578,
+        "f1_weighted": 0.6174,
+        "roc_auc_ovr": 0.8044,
+        "pr_auc_macro": 0.7102,
+        "cohen_kappa": 0.4531,
+        "log_loss": 1.6383,
+        "brier_score": 0.6136,
+        "f1_macro_ci95": [
+          0.522,
+          0.633
+        ],
+        "accuracy_ci95": [
+          0.588,
+          0.7176
+        ]
+      },
+      "generalization_gap_f1": 0.1147
+    }
+  },
+  "per_class_test_report": {
+    "Unsuitable": {
+      "precision": 0.9411764705882353,
+      "recall": 0.8791208791208791,
+      "f1-score": 0.9090909090909091,
+      "support": 182.0
+    },
+    "Partially Suitable": {
+      "precision": 0.7551020408163265,
+      "recall": 0.8314606741573034,
+      "f1-score": 0.7914438502673797,
+      "support": 89.0
+    },
+    "Suitable": {
+      "precision": 0.9456521739130435,
+      "recall": 0.9775280898876404,
+      "f1-score": 0.9613259668508287,
+      "support": 89.0
+    },
+    "accuracy": 0.8916666666666667,
+    "macro avg": {
+      "precision": 0.8806435617725351,
+      "recall": 0.8960365477219409,
+      "f1-score": 0.8872869087363725,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.8962812298832575,
+      "recall": 0.8916666666666667,
+      "f1-score": 0.8929196088279611,
+      "support": 360.0
+    }
+  },
+  "score_metrics_test": {
+    "mae": 5.37,
+    "rmse": 7.31,
+    "r2": 0.9125,
+    "spearman_rho": 0.8996
+  },
+  "score_metrics_ood": {
+    "mae": 7.81,
+    "rmse": 10.4,
+    "r2": 0.8443,
+    "spearman_rho": 0.876
+  },
+  "learning_curve": {
+    "sample_sizes": [
+      215,
+      431,
+      647,
+      863,
+      1079
+    ],
+    "train_f1": [
+      0.9962,
+      0.99,
+      0.9937,
+      0.993,
+      0.993
+    ],
+    "val_f1": [
+      0.847,
+      0.8732,
+      0.8739,
+      0.8835,
+      0.8837
+    ]
+  },
+  "slice_metrics": {
+    "Domain: Backend Engineering": {
+      "n": 71,
+      "accuracy": 0.8732,
+      "f1_macro": 0.8557
+    },
+    "Domain: Cloud & DevOps": {
+      "n": 46,
+      "accuracy": 0.8913,
+      "f1_macro": 0.8921
+    },
+    "Domain: Data Analytics & BI": {
+      "n": 45,
+      "accuracy": 0.9111,
+      "f1_macro": 0.9016
+    },
+    "Domain: Data Science & ML": {
+      "n": 71,
+      "accuracy": 0.8592,
+      "f1_macro": 0.863
+    },
+    "Domain: Frontend & Fullstack": {
+      "n": 53,
+      "accuracy": 0.8868,
+      "f1_macro": 0.8933
+    },
+    "Domain: Product & Business Analysis": {
+      "n": 74,
+      "accuracy": 0.9324,
+      "f1_macro": 0.9195
+    },
+    "Slice: Missing Exp/Edu Info": {
+      "n": 82,
+      "accuracy": 0.8537,
+      "f1_macro": 0.8341
+    },
+    "Slice: Complete Resume Metadata": {
+      "n": 278,
+      "accuracy": 0.9029,
+      "f1_macro": 0.9009
+    },
+    "Slice: Keyword-Stuffed Resumes": {
+      "n": 45,
+      "accuracy": 0.7111,
+      "f1_macro": 0.7111
+    },
+    "OOD: Bioinformatics & Clinical AI": {
+      "n": 68,
+      "accuracy": 0.7794,
+      "f1_macro": 0.7602
+    },
+    "OOD: Quantitative FinTech & Risk": {
+      "n": 81,
+      "accuracy": 0.8148,
+      "f1_macro": 0.7958
+    },
+    "OOD: Robotics & Embedded Systems": {
+      "n": 67,
+      "accuracy": 0.806,
+      "f1_macro": 0.807
+    }
+  },
+  "top_permutation_features": [
+    {
+      "feature": "core_mandatory_coverage",
+      "importance": 0.0846
+    },
+    {
+      "feature": "mandatory_skill_coverage",
+      "importance": 0.0416
+    },
+    {
+      "feature": "exp_gap_years",
+      "importance": 0.0115
+    },
+    {
+      "feature": "generic_only_ratio",
+      "importance": 0.0075
+    },
+    {
+      "feature": "lsa_abs_diff_3",
+      "importance": 0.0061
+    },
+    {
+      "feature": "exp_ratio",
+      "importance": 0.0058
+    },
+    {
+      "feature": "lsa_abs_diff_7",
+      "importance": 0.005
+    },
+    {
+      "feature": "matched_skill_count",
+      "importance": 0.0044
+    },
+    {
+      "feature": "missing_mandatory_count",
+      "importance": 0.0039
+    },
+    {
+      "feature": "lsa_abs_diff_0",
+      "importance": 0.0029
+    },
+    {
+      "feature": "skill_jaccard",
+      "importance": 0.0028
+    },
+    {
+      "feature": "req_edu_level",
+      "importance": 0.0018
+    },
+    {
+      "feature": "skills_tfidf_cosine",
+      "importance": 0.0017
+    },
+    {
+      "feature": "exp_deficit_confirmed",
+      "importance": 0.0013
+    },
+    {
+      "feature": "length_ratio",
+      "importance": 0.0011
+    }
+  ],
+  "error_cases": [
+    {
+      "pair_id": "RES_0066_JD_0018_2",
+      "split": "OOD Unseen Test",
+      "job_domain": "Quantitative FinTech & Risk",
+      "job_role": "Quantitative Risk Analyst",
+      "actual_suitability": "Partially Suitable",
+      "predicted_suitability": "Unsuitable",
+      "ground_truth_score": 68.06,
+      "predicted_score": 26.61,
+      "confidence": 0.798,
+      "missing_exp_in_text": false,
+      "missing_edu_in_text": false,
+      "keyword_stuffed": false,
+      "root_cause": "Out-of-distribution domain with specialized unseen terminology reduced LSA/TF-IDF contextual alignment compared to in-distribution training roles.",
+      "improvement_recommendation": "Integrate lightweight local sentence-transformer embeddings (frozen bi-encoder) alongside dynamic section-aware skill extraction."
+    },
+    {
+      "pair_id": "RES_0077_JD_0027_0",
+      "split": "In-Dist Test",
+      "job_domain": "Backend Engineering",
+      "job_role": "Backend Software Engineer",
+      "actual_suitability": "Unsuitable",
+      "predicted_suitability": "Partially Suitable",
+      "ground_truth_score": 18.98,
+      "predicted_score": 54.26,
+      "confidence": 0.822,
+      "missing_exp_in_text": false,
+      "missing_edu_in_text": true,
+      "keyword_stuffed": false,
+      "root_cause": "Resume omitted explicit experience or education details in text; latent candidate suitability diverged from median-imputed expectation.",
+      "improvement_recommendation": "Predict explicit uncertainty intervals / flag incomplete profiles for targeted recruiter clarification rather than forcing high-confidence point classification."
+    },
+    {
+      "pair_id": "RES_0052_JD_0016_2",
+      "split": "OOD Unseen Test",
+      "job_domain": "Quantitative FinTech & Risk",
+      "job_role": "Quantitative Risk Analyst",
+      "actual_suitability": "Partially Suitable",
+      "predicted_suitability": "Unsuitable",
+      "ground_truth_score": 60.36,
+      "predicted_score": 27.72,
+      "confidence": 0.988,
+      "missing_exp_in_text": false,
+      "missing_edu_in_text": false,
+      "keyword_stuffed": false,
+      "root_cause": "Out-of-distribution domain with specialized unseen terminology reduced LSA/TF-IDF contextual alignment compared to in-distribution training roles.",
+      "improvement_recommendation": "Integrate lightweight local sentence-transformer embeddings (frozen bi-encoder) alongside dynamic section-aware skill extraction."
+    },
+    {
+      "pair_id": "RES_0023_JD_0014_0",
+      "split": "In-Dist Test",
+      "job_domain": "Data Science & ML",
+      "job_role": "Junior Data Scientist",
+      "actual_suitability": "Unsuitable",
+      "predicted_suitability": "Partially Suitable",
+      "ground_truth_score": 29.95,
+      "predicted_score": 60.38,
+      "confidence": 0.828,
+      "missing_exp_in_text": false,
+      "missing_edu_in_text": false,
+      "keyword_stuffed": false,
+      "root_cause": "Borderline decision near class boundary (GT score 29.9) where partial skill overlap conflicted with experience/domain adjustments.",
+      "improvement_recommendation": "Use ordinal classification loss (CORN/CORAL) or calibrated threshold tuning to penalize adjacent-class drift."
+    },
+    {
+      "pair_id": "RES_0008_JD_0006_1",
+      "split": "OOD Unseen Test",
+      "job_domain": "Robotics & Embedded Systems",
+      "job_role": "Senior Robotics SLAM Engineer",
+      "actual_suitability": "Unsuitable",
+      "predicted_suitability": "Partially Suitable",
+      "ground_truth_score": 16.24,
+      "predicted_score": 45.0,
+      "confidence": 0.512,
+      "missing_exp_in_text": true,
+      "missing_edu_in_text": false,
+      "keyword_stuffed": false,
+      "root_cause": "Resume omitted explicit experience or education details in text; latent candidate suitability diverged from median-imputed expectation.",
+      "improvement_recommendation": "Predict explicit uncertainty intervals / flag incomplete profiles for targeted recruiter clarification rather than forcing high-confidence point classification."
+    },
+    {
+      "pair_id": "RES_0154_JD_0042_2",
+      "split": "In-Dist Test",
+      "job_domain": "Frontend & Fullstack",
+      "job_role": "Junior Frontend Engineer",
+      "actual_suitability": "Unsuitable",
+      "predicted_suitability": "Partially Suitable",
+      "ground_truth_score": 29.53,
+      "predicted_score": 58.26,
+      "confidence": 0.718,
+      "missing_exp_in_text": false,
+      "missing_edu_in_text": false,
+      "keyword_stuffed": false,
+      "root_cause": "Borderline decision near class boundary (GT score 29.5) where partial skill overlap conflicted with experience/domain adjustments.",
+      "improvement_recommendation": "Use ordinal classification loss (CORN/CORAL) or calibrated threshold tuning to penalize adjacent-class drift."
+    },
+    {
+      "pair_id": "RES_0016_JD_0001_0",
+      "split": "OOD Unseen Test",
+      "job_domain": "Robotics & Embedded Systems",
+      "job_role": "Senior Robotics SLAM Engineer",
+      "actual_suitability": "Unsuitable",
+      "predicted_suitability": "Partially Suitable",
+      "ground_truth_score": 29.7,
+      "predicted_score": 58.14,
+      "confidence": 0.708,
+      "missing_exp_in_text": false,
+      "missing_edu_in_text": true,
+      "keyword_stuffed": false,
+      "root_cause": "Resume omitted explicit experience or education details in text; latent candidate suitability diverged from median-imputed expectation.",
+      "improvement_recommendation": "Predict explicit uncertainty intervals / flag incomplete profiles for targeted recruiter clarification rather than forcing high-confidence point classification."
+    }
+  ]
+}

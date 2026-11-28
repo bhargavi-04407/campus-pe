@@ -1,0 +1,28 @@
+{
+  "raw_row_count": 1848,
+  "dropped_missing_target": 1,
+  "dropped_corrupted_or_short_text": 2,
+  "dropped_exact_duplicates": 46,
+  "clean_row_count": 1799,
+  "unique_resumes": 450,
+  "unique_jds": 90,
+  "class_distribution": {
+    "Unsuitable": 909,
+    "Suitable": 451,
+    "Partially Suitable": 439
+  },
+  "missing_exp_in_text_rate": 0.1151,
+  "missing_edu_in_text_rate": 0.1006,
+  "keyword_stuffed_rate": 0.1101,
+  "ood_row_count": 216,
+  "ood_class_distribution": {
+    "Unsuitable": 88,
+    "Suitable": 71,
+    "Partially Suitable": 57
+  },
+  "ood_domains": [
+    "Bioinformatics & Clinical AI",
+    "Quantitative FinTech & Risk",
+    "Robotics & Embedded Systems"
+  ]
+}

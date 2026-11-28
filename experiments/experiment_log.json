@@ -1,0 +1,93 @@
+{
+  "split_strategy": "GroupShuffleSplit(80/20) grouped by resume_id + 5-fold StratifiedGroupKFold",
+  "train_rows": 1439,
+  "test_rows": 360,
+  "train_unique_resumes": 360,
+  "test_unique_resumes": 90,
+  "selected_model": "RandomForest",
+  "score_regressor_train_mae": 3.24,
+  "experiments": [
+    {
+      "model_name": "RuleCosineBaseline",
+      "role": "Non-ML Heuristic Baseline",
+      "best_params": {
+        "skill_weight": 0.65,
+        "tfidf_weight": 0.35
+      },
+      "cv_accuracy": 0.5844,
+      "cv_f1_macro": 0.4775,
+      "cv_log_loss": 0.9719,
+      "cv_roc_auc_ovr": 0.7104,
+      "fit_seconds": 37.88
+    },
+    {
+      "model_name": "SimpleCosineMLBaseline",
+      "role": "Simple ML Baseline (4 lexical/count features + LogReg)",
+      "best_params": {
+        "C": 1.0
+      },
+      "cv_accuracy": 0.7762,
+      "cv_f1_macro": 0.7429,
+      "cv_log_loss": 0.5095,
+      "cv_roc_auc_ovr": 0.9007,
+      "fit_seconds": 54.43
+    },
+    {
+      "model_name": "RegularizedLogReg",
+      "role": "Multinomial Logistic Regression (Full Engineered + LSA Features)",
+      "best_params": {
+        "C": 1.0
+      },
+      "cv_accuracy": 0.8464,
+      "cv_f1_macro": 0.8386,
+      "cv_log_loss": 0.3523,
+      "cv_roc_auc_ovr": 0.9555,
+      "fit_seconds": 15.37
+    },
+    {
+      "model_name": "RandomForest",
+      "role": "Random Forest Classifier (Full Engineered + LSA Features)",
+      "best_params": {
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "cv_accuracy": 0.8909,
+      "cv_f1_macro": 0.8789,
+      "cv_log_loss": 0.2817,
+      "cv_roc_auc_ovr": 0.9735,
+      "fit_seconds": 80.19
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "role": "Histogram Gradient Boosting Classifier (Full Engineered + LSA Features)",
+      "best_params": {
+        "l2_regularization": 0.5,
+        "learning_rate": 0.04,
+        "max_depth": 4,
+        "max_iter": 250
+      },
+      "cv_accuracy": 0.886,
+      "cv_f1_macro": 0.8748,
+      "cv_log_loss": 0.2935,
+      "cv_roc_auc_ovr": 0.9698,
+      "fit_seconds": 182.97
+    },
+    {
+      "model_name": "MLPNeuralNet",
+      "role": "Multi-Layer Perceptron Neural Net (Full Engineered + LSA Features)",
+      "best_params": {
+        "alpha": 0.01,
+        "hidden_layer_sizes": [
+          96,
+          48
+        ]
+      },
+      "cv_accuracy": 0.8582,
+      "cv_f1_macro": 0.8362,
+      "cv_log_loss": 0.3236,
+      "cv_roc_auc_ovr": 0.9592,
+      "fit_seconds": 22.31
+    }
+  ]
+}
